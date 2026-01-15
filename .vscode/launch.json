@@ -1,0 +1,66 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "GuessNumberGame",
+      "request": "launch",
+      "mainClass": "GuessNumberGame",
+      "projectName": "JAVA_8ab98ace"
+    },
+    {
+      "type": "java",
+      "name": "Mutiple",
+      "request": "launch",
+      "mainClass": "Mutiple",
+      "projectName": "JAVA_8ab98ace"
+    },
+    {
+      "type": "java",
+      "name": "Output_a",
+      "request": "launch",
+      "mainClass": "Output_a",
+      "projectName": "JAVA_8ab98ace"
+    },
+    {
+      "type": "java",
+      "name": "Output_Aphabet",
+      "request": "launch",
+      "mainClass": "Output_Aphabet",
+      "projectName": "JAVA_8ab98ace"
+    },
+    {
+      "type": "java",
+      "name": "output_aphabet",
+      "request": "launch",
+      "mainClass": "output_aphabet",
+      "projectName": "JAVA_8ab98ace"
+    },
+    {
+      "type": "java",
+      "name": "Test",
+      "request": "launch",
+      "mainClass": "Test",
+      "projectName": "JAVA_8ab98ace"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "d:/vscode/JAVA",
+      "program": "d:/vscode/JAVA/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
